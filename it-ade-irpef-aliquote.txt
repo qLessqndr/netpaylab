@@ -1,0 +1,215 @@
+SOURCE: https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef
+FETCHED: 2026-12-19T11:13:36.249Z
+
+Vai al contenuto principale
+Ministero dell’Economia e delle finanze
+Facebook: apre una nuova finestra
+Twitter: apre una nuova finestra
+LinkedIn: apre una nuova finestra
+Instagram: apre una nuova finestra
+Whatsapp: apre una nuova finestra
+YouTube: apre una nuova finestra
+Feed Rss: apre una nuova finestra
+sogei.agenzia.header.languages.available :
+ITA
+ENG
+DEU
+Prenota appuntamento
+Disdici appuntamento
+Chiamaci 800.90.96.96
+Contatti e assistenza
+Trova l'ufficio
+Apri menu principale
+Barra di ricerca
+Ricerca
+Ricerca
+Menu principale
+Cerca nel sito:
+Cerca
+Cittadini
+Agevolazioni
+Dichiarazioni
+Pagamenti e rimborsi
+Fabbricati e terreni
+Accertamenti e regolarizzazioni
+Istanze e comunicazioni
+Registrazione contratti/atti
+Imprese
+Agevolazioni
+Dichiarazioni
+Pagamenti
+Rimborsi
+Fabbricati e terreni
+Accertamenti e regolarizzazioni
+Istanze
+Comunicazioni
+Registrazione contratti/atti
+Professionisti
+Agevolazioni
+Dichiarazioni
+Pagamenti
+Rimborsi
+Fabbricati e terreni
+Accertamenti e regolarizzazioni
+Istanze
+Comunicazioni
+Registrazione contratti/atti
+Intermediari
+Agevolazioni
+Dichiarazioni
+Pagamenti
+Rimborsi
+Fabbricati e terreni
+Accertamenti e regolarizzazioni
+Istanze
+Comunicazioni
+Registrazione contratti/atti
+Enti e PA
+Agevolazioni
+Dichiarazioni
+Pagamenti
+Rimborsi
+Fabbricati e terreni
+Accertamenti e regolarizzazioni
+Istanze
+Comunicazioni
+Registrazione contratti/atti
+Agenzia
+Chi siamo
+Uffici e Pec
+Azioni collettive
+Carta dei servizi e sistema di ascolto
+Amministrazione trasparente
+Agenzia comunica
+Prevenzione della corruzione
+Protezione dati personali
+Comitato unico di garanzia (Cug)
+Sicurezza dei dati
+I nostri uffici
+Accedi all'area riservata
+Accedi all'area riservata
+Ti trovi in:
+Home
+Schede informative e servizi
+Pagamenti
+Imposta sul reddito delle persone fisiche (Irpef)
+Regole generali per persone fisiche
+Aliquote e calcolo dell'Irpef
+Menu della sezione Imposta sul reddito delle persone fisiche (Irpef)
+Apri menu della sezione Imposta sul reddito delle persone fisiche (Irpef)
+Informazioni
+Che cos'è
+Regole generali per persone fisiche
+Aliquote e calcolo dell'Irpef
+Come e quando presentare la dichiarazione dei redditi
+Come si paga l'Irpef
+Informazioni per specifiche categorie di lavoratori
+Agevolazioni per chi trasferisce la residenza in Italia
+Come impugnare un accertamento fiscale
+Pensionati provenienti da altri Paesi UE
+Pendolari transfrontalieri
+Accordi sulle doppie imposizioni
+Aliquote e calcolo dell'Irpef
+Ultimo aggiornamento: 13 gennaio 2026
+L’Irpef si applica sul reddito complessivo del soggetto. L’imposta lorda si calcola applicando al reddito complessivo, al netto degli oneri deducibili, le aliquote per scaglioni.
+Tabella aliquote Irpef
+Dall’anno 2024 l’imposta lorda si calcola applicando le seguenti aliquote:
+-->
+REDDITO IMPONIBILE
+(per scaglioni)
+|
+ALIQUOTA
+(per scaglioni)
+|
+IMPOSTA DOVUTA SUI REDDITI INTERMEDI COMPRESI NEGLI SCAGLIONI
+|
+fino a euro 28.000
+|
+23%
+|
+23% sull’intero importo
+|
+da 28.001 fino a euro 50.000
+|
+35%
+|
+6.440 euro + 35% sul reddito che supera i 28.000 euro fino a 50.000 euro
+|
+oltre a euro 50.000
+|
+43%
+|
+14.140 euro + 43% sul reddito che supera i 50.000 euro
+|
+ATTENZIONE: la legge di Bilancio 2026 ha ridotto la seconda aliquota dell’Irpef dal 35 al 33 per cento. Ne consegue che, per i redditi imponibili superiori a 50.000 euro, l’imposta dovuta è pari a 13.700 euro (non più 14.140) + il 43% sul reddito eccedente i 50.000 euro. Nei confronti dei contribuenti con reddito complessivo superiore a 200.000 euro, è stato previsto un meccanismo di sterilizzazione del beneficio fiscale derivante dalla riduzione dell’aliquota (articolo 1, commi 3 e 4, legge n. 199/2025).
+Soggetti residenti
+Per i soggetti residenti, il reddito complessivo è formato da tutti i redditi ovunque prodotti.
+Alcune spese (“oneri deducibili”) possono ridurre il reddito complessivo, come per esempio i contributi previdenziali e assistenziali o le erogazioni liberali in favore degli enti no profit.
+L’imposta lorda si calcola applicando al reddito complessivo, al netto degli oneri deducibili, le aliquote per scaglioni.
+L’Irpef dovuta dal contribuente è determinata sottraendo dall’imposta lorda le detrazioni previste dalla normativa: ad esempio, le detrazioni previste per tipologia di reddito prodotto (lavoro dipendente, pensione, autonomo), la detrazione per il coniuge, i figli (di età pari o superiore a 21 anni ma inferiore a 30 anni ovvero anche superiore a 30 anni in caso di disabilità accertata ai sensi dell’articolo 3 della legge n. 104/1992) e gli ascendenti che convivano con il contribuente, e le detrazioni riconosciute a fronte di alcune tipologie di spese sostenute durante l’anno (come salute, istruzione, interessi per il mutuo dell’abitazione, ecc). Inoltre vanno sottratti i crediti d’imposta spettanti.
+Le detrazioni sono riconosciute generalmente fino all’ammontare dell’imposta dovuta. Non possono essere rimborsati importi superiori.
+Soggetti non residenti
+Per i soggetti non residenti il reddito complessivo è formato solo dai redditi prodotti in Italia.
+I soggetti non residenti possono portare in diminuzione del reddito complessivo solo alcuni oneri deducibili, come le donazioni (l’elenco completo si trova all’articolo 24 comma 2 del Testo unico delle imposte sui redditi).
+Come per i soggetti residenti, l’imposta lorda si calcola applicando al reddito complessivo, al netto degli oneri deducibili, le aliquote per scaglioni. Dall’imposta lorda i soggetti non residenti possono sottrarre alcune detrazioni, come le detrazioni per lavoro dipendente, quelle per spese relative a ristrutturazioni edilizie o per alcuni tipi di donazioni (l’elenco completo si trova all’articolo 24 comma 3 del Testo unico delle imposte sui redditi. Non spettano le detrazioni per carichi di famiglia.
+Soggetti “Schumacker”
+Hanno diritto a tutte le deduzioni e detrazioni i soggetti c.d. “Schumacker”, cioè i soggetti non residenti in Italia che si trovano nelle seguenti condizioni:
+il reddito prodotto in Italia è pari almeno al 75% del reddito complessivamente prodotto
+non fruiscono di agevolazioni fiscali analoghe nello Stato di residenza.
+Per maggiori informazioni riguardo l’applicazione dell’Irpef ai soggetti “Schumacker” si può consultare il decreto del Ministero dell’Economia e delle Finanze del 21 settembre del 2015.
+Normativa e prassi
+Testo unico delle imposte sui redditi - TUIR
+Articolo 1, commi 2-11, della legge n. 207 del 2024 - Bilancio di previsione dello Stato per l’anno finanziario 2025 e bilancio pluriennale per il triennio 2025-2027
+Decreto legislativo n. 216/2023
+Legge di Bilancio 2022
+Circolare n. 4 del 18 febbraio 2022
+Questa pagina fa parte del portale Your Europe della Commissione europea.
+Hai trovato quello che cercavi?
+Aiutaci a migliorare
+Link correlati
+Personal Income Tax - Irpef - English version
+L'Agenzia
+Chi siamo
+Amministrazione trasparente
+Whistleblowing
+Atti di notifica
+Accesso civico
+Vedi tutti i contenuti
+Servizi
+Correzione dati catastali
+Controllo partita Iva
+Archivio Vies
+Verifica glifo
+Vedi tutti i servizi
+Strumenti
+Software di compilazione
+Modelli
+Specifiche tecniche
+Codici tributo
+Vedi tutti gli strumenti
+Sede Legale
+Agenzia delle Entrate - via Giorgione n. 106, 00147 Roma
+Codice Fiscale e Partita Iva: 06363391001
+Contatti e assistenza
+Prenota un appuntamento e recapiti uffici
+Direzioni regionali
+Seguici su
+Facebook: apre una nuova finestra
+Twitter: apre una nuova finestra
+LinkedIn: apre una nuova finestra
+Instagram: apre una nuova finestra
+Whatsapp: apre una nuova finestra
+YouTube: apre una nuova finestra
+Feed Rss: apre una nuova finestra
+Altre informazioni
+Link utili
+Archivio
+Privacy e note legali
+Dichiarazione di accessibilità
+Le news dell'Agenzia anche su WhatsApp
+Conosci il canale WhatsApp dell'Agenzia delle Entrate?
+News fiscali, scadenze, documenti in uscita, approfondimenti sulle novità più importanti
+Iscriviti per restare sempre aggiornato!
+Chiudi Seguici su WhatsApp
+Torna al sito
+Nascosta
