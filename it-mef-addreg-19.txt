@@ -1,5 +1,5 @@
 SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=19
-FETCHED: 2026-12-19T11:17:02.039Z
+FETCHED: 2026-12-19T11:18:26.913Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
