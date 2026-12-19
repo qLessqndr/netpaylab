@@ -20,6 +20,7 @@ for (const s of sources) {
       execFileSync('pdftotext', ['-layout', `${outDir}/${s.id}.pdf`, `${outDir}/${s.id}.txt`]);
       text = await readFile(`${outDir}/${s.id}.txt`, 'utf8');
     } else {
+      if (s.raw) await writeFile(`${outDir}/${s.id}.html.txt`, buf.toString('utf8'));
       text = htmlToText(buf.toString('utf8'));
       await writeFile(`${outDir}/${s.id}.txt`, `SOURCE: ${s.url}\nFETCHED: ${new Date().toISOString()}\n\n${text}`);
     }
