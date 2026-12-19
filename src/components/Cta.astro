@@ -1,0 +1,11 @@
+---
+// Call to action (template or affiliate). Renders nothing until a link is provided.
+interface Props { href?: string; text?: string; affiliate?: boolean }
+const { href, text, affiliate = false } = Astro.props;
+---
+{href && (
+  <aside class="box">
+    <p><a href={href} rel={affiliate ? 'sponsored noopener' : 'noopener'}>{text}</a></p>
+    {affiliate && <p class="note">Affiliate link: if you sign up, we may earn a commission at no extra cost to you.</p>}
+  </aside>
+)}

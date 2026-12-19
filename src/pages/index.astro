@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, COUNTRIES, COMING } from '../site.js';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: new URL('/', Astro.site).href }];
+---
+<Base title="netpaylab — net salary and tax calculators with official sources" description="Free take-home pay and tax calculators for European countries, built from official tax sources and dated. No sign-up, no cookies." jsonld={jsonld}>
+  <h1>Net salary and tax calculators, checked against official sources</h1>
+  <p class="lead">Every rate comes from the tax authority's own documents and shows the date it was verified. Calculations run in your browser.</p>
+  {COUNTRIES.map((c) => (
+    <section>
+      <h2>{c.name}</h2>
+      <ul class="tools">{c.tools.map((t) => <li><a href={t.href} hreflang={c.lang}>{t.label}</a></li>)}</ul>
+    </section>
+  ))}
+  <h2>Coming next</h2>
+  <ul>{COMING.map((c) => <li>{c}</li>)}</ul>
+</Base>

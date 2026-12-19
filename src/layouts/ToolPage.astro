@@ -1,0 +1,65 @@
+---
+import Base from './Base.astro';
+import Cta from '../components/Cta.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE_NAME, T } from '../site.js';
+interface Props {
+  lang: 'en' | 'it'; seoTitle: string; h1: string; description: string; lead: string; toolName: string;
+  updated: string; verified: string; sources: { label: string; url: string }[]; faq: { q: string; a: string }[];
+  related: { href: string; label: string }[]; disclaimer?: string; cta?: { href?: string; text?: string; affiliate?: boolean };
+}
+const p = Astro.props;
+const t = T[p.lang];
+const home = new URL(p.lang === 'en' ? '/' : `/${p.lang}/`, Astro.site).href;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const embedUrl = new URL(`/embed${Astro.url.pathname}`, Astro.site).href;
+const snippet = `<iframe src="${embedUrl}" width="100%" height="720" style="border:0;max-width:720px" loading="lazy" title="${p.toolName}"></iframe>\n<p><a href="${url}">${p.toolName}</a> — ${SITE_NAME}</p>`;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: p.toolName, url, description: p.description,
+    applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: p.lang,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: SITE_NAME, item: home },
+    { '@type': 'ListItem', position: 2, name: p.toolName, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({
+    '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })) },
+];
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(p.lang === 'it' ? 'it-IT' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title={p.seoTitle} description={p.description} lang={p.lang} jsonld={jsonld}>
+  <nav class="crumb" aria-label="Breadcrumb"><a href={home}>{t.home}</a> › {p.toolName}</nav>
+  <h1>{p.h1}</h1>
+  <p class="lead">{p.lead}</p>
+  <slot name="tool" />
+  <AdSlot />
+  <h2>{t.how}</h2>
+  <slot name="explain" />
+  <h2>{t.example}</h2>
+  <slot name="example" />
+  <h2>{t.faq}</h2>
+  {p.faq.map((f) => (<><h3>{f.q}</h3><p set:html={f.a} /></>))}
+  <h2>{t.sources}</h2>
+  <ul>{p.sources.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a></li>)}</ul>
+  <p class="note">{t.rulesVerified} {fmt(p.verified)}. {t.updated} {fmt(p.updated)}.</p>
+  {p.disclaimer && <p class="note"><strong>{t.note}:</strong> {p.disclaimer}</p>}
+  <Cta {...p.cta} />
+  <section class="box">
+    <h2 style="margin-top:0">{t.embed}</h2>
+    <p class="note">{t.embedNote}</p>
+    <textarea id="embed-code" rows="4" readonly aria-label={t.embed}>{snippet}</textarea>
+    <button type="button" id="copy-embed" data-done={t.copied}>{t.copy}</button>
+  </section>
+  {p.related.length > 0 && (<>
+    <h2>{t.related}</h2>
+    <ul class="tools">{p.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul>
+  </>)}
+</Base>
+<script>
+  const btn = document.getElementById('copy-embed');
+  const ta = document.getElementById('embed-code') as HTMLTextAreaElement | null;
+  btn?.addEventListener('click', async () => {
+    if (!ta) return;
+    try { await navigator.clipboard.writeText(ta.value); } catch { ta.select(); document.execCommand('copy'); }
+    btn.textContent = btn.dataset.done || 'OK';
+  });
+</script>

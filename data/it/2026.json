@@ -1,0 +1,80 @@
+{
+  "country": "it",
+  "year": 2026,
+  "verified_on": "2026-12-19",
+  "status": "verified",
+  "_how": "Every value was read in the text copies of the official documents saved by the snapshot job (branch 'snapshots').",
+  "irpef": {
+    "brackets": [
+      {
+        "up_to": 28000,
+        "rate_pct": 23
+      },
+      {
+        "up_to": 50000,
+        "rate_pct": 33
+      },
+      {
+        "up_to": null,
+        "rate_pct": 43
+      }
+    ],
+    "max_supported_income": 200000,
+    "source": "it-ade-irpef-aliquote",
+    "note": "Legge 199/2025 (bilancio 2026): second bracket 35% -> 33%; benefit neutralised above 200,000 EUR of total income (art. 1, c. 3-4)."
+  },
+  "detrazione_lavoro": {
+    "t1": 15000,
+    "base1": 1955,
+    "min": 690,
+    "min_td": 1380,
+    "t2": 28000,
+    "base2": 1910,
+    "extra2": 1190,
+    "t3": 50000,
+    "bonus65": 65,
+    "bonus65_from": 25000,
+    "bonus65_to": 35000,
+    "source": "it-ade-circolare-4e-2025",
+    "note": "bonus65: art. 13 c. 1.1 TUIR (+65 EUR for total income over 25,000 and up to 35,000), circolare 4/E 2022; circolare 4/E 2025 confirms the other provisions of art. 13 still apply.",
+    "bonus65_source": "it-ade-circolare-4e-2022"
+  },
+  "cuneo": {
+    "somma_up_to": 20000,
+    "somma_bands": [
+      {
+        "up_to": 8500,
+        "rate_pct": 7.1
+      },
+      {
+        "up_to": 15000,
+        "rate_pct": 5.3
+      },
+      {
+        "up_to": null,
+        "rate_pct": 4.8
+      }
+    ],
+    "det_amount": 1000,
+    "det_full_to": 32000,
+    "det_zero_at": 40000,
+    "source": "it-ade-circolare-4e-2025",
+    "note": "Legge 207/2024 art. 1 c. 4-9, structural from 2025."
+  },
+  "trattamento_integrativo": {
+    "up_to": 15000,
+    "amount": 1200,
+    "capienza_reduction": 75,
+    "source": "it-ade-circolare-4e-2025",
+    "note": "Only the case up to 15,000 EUR is modelled; between 15,000 and 28,000 EUR it needs other deductions (family, mortgages) that this calculator does not ask for."
+  },
+  "inps": {
+    "rate_pct": 9.19,
+    "prima_fascia": 56224,
+    "extra_rate_pct": 1,
+    "massimale": 122295,
+    "source": "it-inps-circolare-6-2026",
+    "rate_source": "it-inps-circolare-23-2007",
+    "note": "9.19% is the employee share for most companies (FPLD); some sectors pay 9.49%: editable in the calculator."
+  }
+}

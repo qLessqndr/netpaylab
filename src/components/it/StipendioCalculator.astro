@@ -1,0 +1,90 @@
+---
+import rules from '../../../data/it/2026.json';
+import regioni from '../../../data/it/addizionali-regionali-2026.json';
+interface Props { embed?: boolean }
+const { embed = false } = Astro.props;
+const regs = regioni.regions;
+---
+<section class="tool" aria-label="Calcolatore stipendio netto">
+  <div class="grid">
+    <label>RAL (lordo annuo, €)
+      <input id="ral" type="number" inputmode="decimal" min="1000" max="200000" step="500" value="30000" />
+    </label>
+    <label>Mensilità
+      <select id="mens"><option value="13" selected>13</option><option value="14">14</option><option value="12">12</option></select>
+    </label>
+    <label>Regione di residenza
+      <select id="reg">
+        {regs.map((r) => <option value={r.id} selected={r.id === 'lombardia'}>{r.name}</option>)}
+      </select>
+    </label>
+    <label>Addiz. comunale %<small>max 0,8% (Roma 0,9%)</small>
+      <input id="com" type="number" inputmode="decimal" min="0" max="0.9" step="0.05" value="0.8" />
+    </label>
+  </div>
+  <div class="result" id="out" aria-live="polite">
+    <div>Netto mensile</div>
+    <div class="big" id="mensile">—</div>
+    <div id="annuo" class="note"></div>
+  </div>
+  <details>
+    <summary>Opzioni avanzate</summary>
+    <div class="grid" style="margin-top:.5rem">
+      <label>Contributi INPS a tuo carico %<small>9,19% per la maggior parte delle aziende</small>
+        <input id="inps" type="number" inputmode="decimal" min="0" max="15" step="0.01" value={rules.inps.rate_pct} />
+      </label>
+      <label>Contratto
+        <select id="td"><option value="0">Tempo indeterminato</option><option value="1">Tempo determinato</option></select>
+      </label>
+    </div>
+  </details>
+  <details open={!embed}>
+    <summary>Dettaglio del calcolo</summary>
+    <div class="tablewrap"><table id="det"><tbody></tbody></table></div>
+  </details>
+  <p class="note" id="regnote" hidden></p>
+  <p class="err" id="err" hidden></p>
+  {embed && <p class="note">Regole {rules.year} verificate il {rules.verified_on}. <a href="/it/stipendio-netto/" target="_blank" rel="noopener">netpaylab</a></p>}
+</section>
+<script type="application/json" id="it-data" set:html={JSON.stringify({ rules, regs })} />
+<script>
+  import { nettoItalia } from '../../lib/it/stipendio.js';
+  const { rules, regs } = JSON.parse(document.getElementById('it-data')!.textContent!);
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const eur = (x: number) => x.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const eur2 = (x: number) => x.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function run() {
+    const err = $('err');
+    err.hidden = true;
+    const ral = parseFloat($('ral').value);
+    const max = rules.irpef.max_supported_income;
+    if (!(ral >= 1000) || ral > max) {
+      err.textContent = `Inserisci una RAL tra 1.000 e ${max.toLocaleString('it-IT')} €.`;
+      err.hidden = false; return;
+    }
+    const reg = regs.find((r: any) => r.id === $('reg').value);
+    const r = nettoItalia({
+      ral, mensilita: parseInt($('mens').value, 10), inpsRatePct: parseFloat($('inps').value) || 0,
+      region: reg,
+      comunalePct: Math.min(0.9, Math.max(0, parseFloat($('com').value) || 0)), tempoDeterminato: $('td').value === '1',
+    }, rules);
+    const rn = $('regnote');
+    rn.hidden = !reg?.not_modelled;
+    rn.textContent = reg?.not_modelled ? `${reg.name}: non inclusa ${reg.not_modelled}.` : '';
+    $('mensile').textContent = eur(r.nettoMensile);
+    $('annuo').textContent = `${eur(r.nettoAnnuo)} netti l'anno su ${r.mensilita} mensilità · trattenute totali ${r.aliquotaMedia.toLocaleString('it-IT')}% della RAL`;
+    const rows: [string, number, boolean?][] = [
+      ['RAL', r.ral], ['− Contributi INPS', -r.inps], ['= Reddito imponibile', r.imponibile, true],
+      ['IRPEF lorda', r.irpefLorda], ['− Detrazione lavoro dipendente', -Math.min(r.detrazioneLavoro, r.irpefLorda)],
+      ['− Ulteriore detrazione (cuneo fiscale)', -r.detrazioneCuneo], ['= IRPEF netta', r.irpefNetta, true],
+      ['− Addizionale regionale', -r.regionale], ['− Addizionale comunale', -r.comunale],
+      ['+ Somma esente (cuneo fiscale)', r.sommaCuneo], ['+ Trattamento integrativo', r.trattamentoIntegrativo],
+      ['= Netto annuo', r.nettoAnnuo, true],
+    ];
+    const tb = document.querySelector('#det tbody')!;
+    tb.innerHTML = rows.filter(([, v, b]) => b || v !== 0)
+      .map(([k, v, b]) => `<tr${b ? ' class="hit"' : ''}><td>${k}</td><td class="num">${eur2(Math.abs(v) === 0 ? 0 : v)}</td></tr>`).join('');
+  }
+  document.querySelectorAll('.tool input, .tool select').forEach((el) => el.addEventListener('input', run));
+  run();
+</script>

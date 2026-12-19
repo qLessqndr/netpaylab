@@ -1,0 +1,86 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import StipendioCalculator from '../../../components/it/StipendioCalculator.astro';
+import rules from '../../../../data/it/2026.json';
+import regioni from '../../../../data/it/addizionali-regionali-2026.json';
+import { nettoItalia } from '../../../lib/it/stipendio.js';
+
+const lomb = regioni.regions.find((r) => r.id === 'lombardia');
+const ex = nettoItalia({ ral: 30000, mensilita: 13, region: lomb, comunalePct: 0.8 }, rules);
+const e = (x: number) => x.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2 });
+const e0 = (x: number) => x.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+const tab = [20000, 25000, 28000, 30000, 35000, 40000, 50000, 60000].map((ral) => ({ ral, r: nettoItalia({ ral, mensilita: 13, region: lomb, comunalePct: 0.8 }, rules) }));
+
+const sources = [
+  { label: 'Agenzia delle Entrate — Aliquote e calcolo dell’Irpef (scaglioni 2026, legge 199/2025)', url: 'https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef' },
+  { label: 'Agenzia delle Entrate — Circolare 4/E del 16 maggio 2025 (detrazioni, cuneo fiscale, trattamento integrativo)', url: 'https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/Circolare+lavoro+dipendente+LB2025+DD+IRPEF+n.+4+del+16+maggio+2025.pdf' },
+  { label: 'INPS — Circolare n. 6 del 30 gennaio 2026 (prima fascia 56.224 €, aliquota aggiuntiva 1%)', url: 'https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf' },
+  { label: 'INPS — Circolare n. 23 del 24 gennaio 2007 (quota a carico del lavoratore 9,19%)', url: 'https://www.inps.it/bussola/visualizzadoc.aspx?sVirtuaLURL=%2Fcircolari%2FCircolare+numero+23+del+24-1-2007.htm' },
+  { label: 'MEF Dipartimento Finanze — Addizionale regionale: disciplina e aliquote per regione', url: 'https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Addizionale-regionale-allIRPEF/disciplina-del-tributo/' },
+  { label: 'MEF Dipartimento Finanze — Addizionale comunale: disciplina (massimo 0,8%, Roma 0,9%)', url: 'https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Addizionale-comunale-allIRPEF/disciplina-del-tributo/' },
+];
+const faq = [
+  { q: 'Qual è la differenza tra RAL e netto?', a: 'La RAL (retribuzione annua lorda) è quanto paga l’azienda prima delle trattenute. Dal lordo si tolgono i contributi INPS a tuo carico, poi l’IRPEF (al netto delle detrazioni) e le addizionali regionale e comunale. Quello che resta, più eventuali bonus come la somma esente del cuneo fiscale, è il netto.' },
+  { q: 'Perché il netto in busta paga è diverso da mese a mese?', a: 'Le addizionali regionale e comunale si pagano a rate nell’anno successivo, a dicembre c’è il conguaglio e la tredicesima ha trattenute diverse. Il calcolatore dà la media annua divisa per le mensilità, che è il dato giusto per confrontare offerte di lavoro.' },
+  { q: 'Cos’è il cuneo fiscale nel 2026?', a: 'Dal 2025 il vecchio taglio dei contributi è stato sostituito da due misure: fino a 20.000 € di reddito una somma esentasse (7,1%, 5,3% o 4,8% del reddito di lavoro dipendente); tra 20.000 e 40.000 € un’ulteriore detrazione fino a 1.000 €, che scende a zero a 40.000 €. Il calcolatore le applica in automatico.' },
+  { q: 'Il calcolo vale anche per il 2027?', a: 'Non ancora. La legge di bilancio 2027 è in discussione in Parlamento (proposta: scaglione al 33% fino a 55.000 € invece di 50.000 €). Aggiorneremo il calcolatore appena il testo sarà pubblicato in Gazzetta Ufficiale, non prima.' },
+  { q: 'Cosa non è incluso?', a: 'Detrazioni per familiari a carico, bonus e premi di produttività, fringe benefit, redditi diversi dal lavoro dipendente, regimi speciali (impatriati, frontalieri) e le soglie di esenzione decise da singoli comuni o regioni. Per redditi oltre 200.000 € la legge prevede regole diverse e il calcolatore non li accetta.' },
+];
+const reg = regioni.regions;
+const pct = (x: number) => `${String(x).replace('.', ',')}%`;
+const eu = (x: number) => `${x.toLocaleString('it-IT')} €`;
+function special(r: any): string {
+  const out: string[] = [];
+  for (const l of r.low_income || []) out.push(l.rate_pct === 0 ? `esente fino a ${eu(l.up_to)}` : `${pct(l.rate_pct)} su tutto il reddito fino a ${eu(l.up_to)}`);
+  for (const d of r.detrazioni || []) out.push(`detrazione ${eu(d.amount)} ${d.above ? `tra ${eu(d.above)} e ${eu(d.up_to)}` : `fino a ${eu(d.up_to)}`}`);
+  if (r.detrazione_lineare) out.push(`oltre ${eu(r.detrazione_lineare.from)} detrazione crescente fino a ${eu(r.detrazione_lineare.amount)}`);
+  return out.join('; ');
+}
+---
+<ToolPage
+  lang="it"
+  seoTitle="Calcolo stipendio netto 2026 da RAL — netto mensile per regione"
+  h1="Calcolo stipendio netto 2026: da RAL a netto mensile"
+  description="Calcola il netto mensile dalla RAL con le regole 2026: IRPEF 23/33/43%, detrazioni, cuneo fiscale, contributi INPS e addizionali della tua regione. Fonti ufficiali."
+  lead="Inserisci la RAL e la regione: vedi subito il netto al mese e ogni trattenuta, con le regole fiscali 2026 verificate sulle fonti ufficiali."
+  toolName="Calcolo stipendio netto"
+  updated="2026-12-19"
+  verified={rules.verified_on}
+  sources={sources}
+  faq={faq}
+  related={[]}
+  disclaimer="Stima per un lavoratore dipendente del settore privato, residente in Italia, assunto tutto l’anno e senza altri redditi né familiari a carico. Non sostituisce la busta paga né un consulente."
+>
+  <StipendioCalculator slot="tool" />
+  <Fragment slot="explain">
+    <ol>
+      <li><strong>Contributi INPS</strong>: 9,19% della RAL (più 1% sulla parte oltre {e0(rules.inps.prima_fascia)}).</li>
+      <li><strong>Reddito imponibile</strong> = RAL − contributi.</li>
+      <li><strong>IRPEF lorda</strong> a scaglioni: 23% fino a 28.000 €, 33% da 28.000 a 50.000 €, 43% oltre.</li>
+      <li><strong>Detrazioni</strong>: detrazione per lavoro dipendente (1.955 € fino a 15.000 €, poi a scalare fino a zero a 50.000 €) e ulteriore detrazione del cuneo fiscale (1.000 € tra 20.000 e 32.000 €, poi a scalare fino a 40.000 €).</li>
+      <li><strong>Addizionali</strong> regionale (a scaglioni, diversa per regione) e comunale, sull’imponibile, solo se l’IRPEF netta è dovuta.</li>
+      <li><strong>Bonus</strong>: somma esente del cuneo fiscale fino a 20.000 € e trattamento integrativo (1.200 €) quando spetta.</li>
+    </ol>
+    <p class="formula">Netto = Imponibile − IRPEF netta − Addizionali + Somma esente + Trattamento integrativo</p>
+  </Fragment>
+  <Fragment slot="example">
+    <p>RAL 30.000 €, residente in Lombardia, addizionale comunale 0,8%, 13 mensilità:</p>
+    <ul>
+      <li>Contributi INPS: 30.000 × 9,19% = {e(ex.inps)} → imponibile {e(ex.imponibile)}</li>
+      <li>IRPEF lorda: {e(ex.irpefLorda)}; detrazione lavoro {e(ex.detrazioneLavoro)}; ulteriore detrazione {e(ex.detrazioneCuneo)} → IRPEF netta {e(ex.irpefNetta)}</li>
+      <li>Addizionali: regionale {e(ex.regionale)}, comunale {e(ex.comunale)}</li>
+      <li><strong>Netto annuo {e(ex.nettoAnnuo)}, cioè {e(ex.nettoMensile)} al mese</strong></li>
+    </ul>
+    <h3>Netto mensile per RAL (Lombardia, comunale 0,8%, 13 mensilità)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>RAL</th><th class="num">Netto annuo</th><th class="num">Netto mensile</th></tr></thead>
+      <tbody>{tab.map(({ ral, r }) => <tr><td>{e0(ral)}</td><td class="num">{e0(r.nettoAnnuo)}</td><td class="num">{e0(r.nettoMensile)}</td></tr>)}</tbody>
+    </table></div>
+    <h3>Addizionale regionale 2026 per regione</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Regione</th><th>Aliquote</th></tr></thead>
+      <tbody>{reg.map((r) => <tr><td>{r.name}</td><td>{r.brackets.map((b: any) => `${pct(b.rate_pct)}${b.up_to ? ` fino a ${eu(b.up_to)}` : r.brackets.length > 1 ? ' oltre' : ''}`).join(' · ')}{special(r) && <><br /><small>{special(r)}</small></>}</td></tr>)}</tbody>
+    </table></div>
+    <p class="note">Fonte: tabelle del Dipartimento delle Finanze (MEF), lette il {regioni.verified_on}. Le regole speciali per i redditi bassi sono incluse; quelle legate a figli o familiari a carico no.</p>
+  </Fragment>
+</ToolPage>

@@ -1,0 +1,42 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, T } from '../site.js';
+interface Props { title: string; description: string; lang?: 'en' | 'it'; noindex?: boolean; jsonld?: object[]; bare?: boolean }
+const { title, description, lang = 'en', noindex = false, jsonld = [], bare = false } = Astro.props;
+const t = T[lang];
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const prefix = lang === 'en' ? '' : `/${lang}`;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content={t.locale} />
+  <meta property="og:site_name" content={SITE_NAME} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta name="twitter:card" content="summary" />
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  <!-- Cloudflare Web Analytics (cookieless): paste the snippet here once enabled. -->
+</head>
+<body>
+  {!bare && (
+    <header class="site"><div class="wrap"><a class="brand" href={`${prefix}/`}>{SITE_NAME}</a></div></header>
+  )}
+  <main class="wrap"><slot /></main>
+  {!bare && (
+    <footer class="site"><div class="wrap">
+      <a href={`${prefix}/about/`}>{t.about}</a><a href={`${prefix}/privacy/`}>{t.privacy}</a><a href="/">English</a><a href="/it/">Italiano</a>
+      <p>{t.footer}</p>
+    </div></footer>
+  )}
+</body>
+</html>

@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { COUNTRIES } from '../../site.js';
+const it = COUNTRIES.find((c) => c.code === 'it')!;
+---
+<Base lang="it" title="netpaylab Italia — calcolatori stipendio netto e tasse con fonti ufficiali" description="Calcolatori gratuiti per stipendio netto e tasse in Italia, aggiornati sulle fonti ufficiali (Agenzia delle Entrate, INPS, MEF) con la data di verifica.">
+  <h1>Calcolatori stipendio e tasse, con fonti ufficiali</h1>
+  <p class="lead">Ogni aliquota viene dai documenti ufficiali (Agenzia delle Entrate, INPS, MEF) e riporta la data di verifica. I calcoli avvengono nel tuo browser.</p>
+  <ul class="tools">{it.tools.map((t) => <li><a href={t.href}>{t.label}</a></li>)}</ul>
+  <h2>In arrivo</h2>
+  <ul><li>Tasse regime forfettario 2027</li><li>Da dipendente a partita IVA: quanto fatturare per guadagnare uguale</li><li>Stipendio netto 2027 (appena la legge di bilancio è in Gazzetta Ufficiale)</li></ul>
+</Base>

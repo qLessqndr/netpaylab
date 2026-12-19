@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="About — netpaylab" description="Who makes netpaylab and how we check the tax rules used in the calculators.">
+  <h1>About netpaylab</h1>
+  <p>netpaylab is an independent project of free salary and tax calculators. <!-- TODO Ale: who you are, 2 lines --></p>
+  <h2>How we check the numbers</h2>
+  <ul>
+    <li>Only official sources: tax authorities, social security institutes, official gazettes.</li>
+    <li>An automated job saves a copy of those pages every week; when they change, we review and update.</li>
+    <li>Every calculator has automated tests with hand-checked cases: if a test fails, the site is not updated.</li>
+    <li>A new year's rules go live only once they are officially published, not while they are proposals.</li>
+  </ul>
+  <h2>Contact</h2>
+  <p>Found a mistake? Write to us: <!-- TODO Ale: contact email -->.</p>
+</Base>
