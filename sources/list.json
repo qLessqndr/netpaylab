@@ -1,11 +1,129 @@
 {
   "_comment": "Official sources read by the snapshot job (GitHub Actions). Text copies land on the 'snapshots' branch. Numbers are published only after they are read in these copies.",
   "sources": [
-    { "id": "it-ade-circolare-4e-2025", "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/Circolare+lavoro+dipendente+LB2025+DD+IRPEF+n.+4+del+16+maggio+2025.pdf" },
-    { "id": "it-ade-irpef-aliquote", "url": "https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef" },
-    { "id": "it-ade-brochure-bilancio-2026", "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/brochure-bilancio-2026" },
-    { "id": "it-mef-bilancio-2026", "url": "https://www.mef.gov.it/focus/Principali-misure-della-legge-di-bilancio-2026/" },
-    { "id": "it-fiscooggi-bilancio-2026", "url": "https://www.fiscooggi.it/portale/-/le-misure-fiscali-del-bilancio-2026-per-il-sostegno-del-reddito" },
-    { "id": "it-inps-circolare-6-2026", "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf" }
+    {
+      "id": "it-ade-circolare-4e-2025",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/8410823/Circolare+lavoro+dipendente+LB2025+DD+IRPEF+n.+4+del+16+maggio+2025.pdf"
+    },
+    {
+      "id": "it-ade-irpef-aliquote",
+      "url": "https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef"
+    },
+    {
+      "id": "it-ade-brochure-bilancio-2026",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/brochure-bilancio-2026"
+    },
+    {
+      "id": "it-mef-bilancio-2026",
+      "url": "https://www.mef.gov.it/focus/Principali-misure-della-legge-di-bilancio-2026/"
+    },
+    {
+      "id": "it-fiscooggi-bilancio-2026",
+      "url": "https://www.fiscooggi.it/portale/-/le-misure-fiscali-del-bilancio-2026-per-il-sostegno-del-reddito"
+    },
+    {
+      "id": "it-inps-circolare-6-2026",
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15151/Allegati/16546_Circolare-numero-6-del-30-01-2026.pdf"
+    },
+    {
+      "id": "it-mef-addreg-disciplina",
+      "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Addizionale-regionale-allIRPEF/disciplina-del-tributo/"
+    },
+    {
+      "id": "it-mef-addcom-disciplina",
+      "url": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Addizionale-comunale-allIRPEF/disciplina-del-tributo/"
+    },
+    {
+      "id": "it-tuir-art13",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art13"
+    },
+    {
+      "id": "it-inps-circolare-23-2007",
+      "url": "https://www.inps.it/bussola/visualizzadoc.aspx?sVirtuaLURL=%2Fcircolari%2FCircolare+numero+23+del+24-1-2007.htm"
+    },
+    {
+      "id": "it-mef-addreg-01",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=1"
+    },
+    {
+      "id": "it-mef-addreg-02",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=2"
+    },
+    {
+      "id": "it-mef-addreg-03",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=3"
+    },
+    {
+      "id": "it-mef-addreg-04",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=4"
+    },
+    {
+      "id": "it-mef-addreg-05",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=5"
+    },
+    {
+      "id": "it-mef-addreg-06",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=6"
+    },
+    {
+      "id": "it-mef-addreg-07",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=7"
+    },
+    {
+      "id": "it-mef-addreg-08",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8"
+    },
+    {
+      "id": "it-mef-addreg-09",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=9"
+    },
+    {
+      "id": "it-mef-addreg-10",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=10"
+    },
+    {
+      "id": "it-mef-addreg-11",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=11"
+    },
+    {
+      "id": "it-mef-addreg-12",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=12"
+    },
+    {
+      "id": "it-mef-addreg-13",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=13"
+    },
+    {
+      "id": "it-mef-addreg-14",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=14"
+    },
+    {
+      "id": "it-mef-addreg-15",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=15"
+    },
+    {
+      "id": "it-mef-addreg-16",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=16"
+    },
+    {
+      "id": "it-mef-addreg-17",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=17"
+    },
+    {
+      "id": "it-mef-addreg-18",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=18"
+    },
+    {
+      "id": "it-mef-addreg-19",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=19"
+    },
+    {
+      "id": "it-mef-addreg-20",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=20"
+    },
+    {
+      "id": "it-mef-addreg-21",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=21"
+    }
   ]
 }
