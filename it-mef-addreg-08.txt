@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8
-FETCHED: 2026-12-19T11:18:24.336Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=08&anno=2026
+FETCHED: 2026-12-19T11:19:37.503Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE LAZIO codice regione 8
+Risultato interrogazione regione/provincia autonoma: REGIONE LAZIO codice regione 08
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,23 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 22-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+1.73 |
+fino a 15000.00 euro |
+3.33 |
+oltre 15000.00 e fino a 28000.00 euro |
+3.33 |
+oltre 28000.00 e fino a 50000.00 euro |
+3.33 |
+oltre 50000.00 euro |
+Disposizioni particolari
+Per i soggetti con un reddito imponibile, ai fini dell'addizionale regionale all'IRPEF, non superiore a euro 28.000,00 l'aliquota dell'addizionale regionale all'IRPEF e' determinata in misura pari all'1,73% (articolo 2, comma 2, legge regionale n. 20 del 31 dicembre 2025). Detrazione pari a 60,00 euro per i soggetti con un reddito imponibile ai fini dell'addizionale regionale all' IRPEF compreso tra 28.001 e 30.000,00 euro (articolo 2, comma 3, legge regionale n. 20 del 31 dicembre 2025).
+Norme di riferimento
+Legge regionale n. 20 del 31 dicembre 2025
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali

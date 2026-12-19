@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=6
-FETCHED: 2026-12-19T11:18:23.874Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=06&anno=2026
+FETCHED: 2026-12-19T11:19:37.003Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE EMILIA-ROMAGNA codice regione 6
+Risultato interrogazione regione/provincia autonoma: REGIONE EMILIA-ROMAGNA codice regione 06
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,21 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 19-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+1.33 |
+fino a 15000.00 euro |
+1.93 |
+oltre 15000.00 e fino a 28000.00 euro |
+2.78 |
+oltre 28000.00 e fino a 50000.00 euro |
+3.33 |
+oltre 50000.00 euro |
+Norme di riferimento
+Articolo 6 del decreto legislativo 6 maggio 2011, n. 68. Articolo 2 della legge regionale 20 dicembre 2006, n. 19 come modificato dall'articolo 2, comma 1, della legge regionale 31 marzo 2025, n. 1, coordinato con le modifiche apportate dalla legge regionale 25 luglio 2025, n. 9.
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali

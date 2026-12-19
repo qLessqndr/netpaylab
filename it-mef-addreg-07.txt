@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=7
-FETCHED: 2026-12-19T11:18:24.107Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=07&anno=2026
+FETCHED: 2026-12-19T11:19:37.252Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE FRIULI VENEZIA GIULIA codice regione 7
+Risultato interrogazione regione/provincia autonoma: REGIONE FRIULI VENEZIA GIULIA codice regione 07
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,23 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 19-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+0.70 |
+fino a 15000.00 euro |
+1.23 |
+oltre 15000.00 e fino a 28000.00 euro |
+1.23 |
+oltre 28000.00 e fino a 50000.00 euro |
+1.23 |
+oltre 50000.00 euro |
+Disposizioni particolari
+Per soggetti aventi un reddito imponibile ai fini dell'addizionale regionale all'IRPEF non superiore a 15.000 euro, l'aliquota e' ridotta dello 0,53 per cento. Pertanto, in ipotesi di reddito imponibile fino a euro 15.000 l'aliquota e' pari a 0,70 per cento. Per reddito imponibile superiore a euro 15.000 l'aliquota e' pari a 1,23 per cento sull'intero importo.
+Norme di riferimento
+Art. 50 D.Lgs. 446/1997 - Art. 1, comma 5, L.R. 25 luglio 2012, n. 14 - Art. 1, comma 727,Legge 30 dicembre 2024, n. 207 (Bilancio di previsione dello Stato per l'anno finanziario 2025).
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali

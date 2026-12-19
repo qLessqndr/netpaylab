@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=4
-FETCHED: 2026-12-19T11:18:23.402Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=04&anno=2026
+FETCHED: 2026-12-19T11:19:36.486Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE CALABRIA codice regione 4
+Risultato interrogazione regione/provincia autonoma: REGIONE CALABRIA codice regione 04
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,15 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 29-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+1.73 |
+Aliquota Unica |
+Norme di riferimento
+ART.1 L.R. N.30 DEL 07/08/2002 come modificato dalla L.R. N.1 DEL 11/01/2006. ART.29, comma 14, D.L. 29/12/2011 N.216, convertito dalla LEGGE 24/02/2012 N.14.
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali

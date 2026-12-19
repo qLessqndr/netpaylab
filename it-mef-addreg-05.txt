@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=5
-FETCHED: 2026-12-19T11:18:23.636Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=05&anno=2026
+FETCHED: 2026-12-19T11:19:36.738Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE CAMPANIA codice regione 5
+Risultato interrogazione regione/provincia autonoma: REGIONE CAMPANIA codice regione 05
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,25 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 29-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+1.73 |
+fino a 15000.00 euro |
+2.96 |
+oltre 15000.00 e fino a 28000.00 euro |
+3.20 |
+oltre 28000.00 e fino a 50000.00 euro |
+3.33 |
+oltre 50000.00 euro |
+Disposizioni particolari
+Ai soggetti aventi un reddito imponibile ai fini dell'addizionale regionale IRPEF non superiore ad euro 28.000,00 lordi e con almeno due figli fiscalmente a carico, spetta una detrazione dell'importo dovuto a titolo di addizionale regionale IRPEF pari ad euro 30,00 per ciascun figlio fiscalmente a carico, in proporzione alla percentuale ed ai mesi a carico (art.1, comma 2, L.R. 30 marzo 2022, n.7). Ai soggetti aventi un reddito imponibile ai fini dell'addizionale regionale IRPEF non superiore ad euro 28.000,00 lordi e con figli con diversa abilita' ai sensi dell'articolo 3 della legge 5 febbraio 1992, n. 104 (legge quadro per l'assistenza, l'integrazione sociale ed i diritti delle persone handicappate), spetta una detrazione dell'importo dovuto a titolo di addizionale regionale IRPEF pari ad euro 40,00 per ciascun figlio portatore di handicap fiscalmente a carico, in proporzione alla percentuale ed ai mesi a carico. (art.1, comma 3, L.R. 30 marzo 2022, n.7)
+Norme di riferimento
+Art. 50 del D.Lgs. 446/1997. Art. 6 del D.Lgs. 68/2011. L.R. 16 gennaio 2014, n. 4. Art. 11, comma 15, D.L. 28 giugno 2013, n. 76, convertito in Legge 9 agosto 2013, n.99. Art. 1, comma 2, Legge 30 dicembre 2021, n. 234. Art. 1 della L.R. 28 dicembre 2021, n. 31. Art. 1 della L.R. 30 marzo 2022, n. 7.
+Note
+Qualora l'imposta dovuta sia minore delle detrazioni di cui ai commi 2 e 3 dell'art.1 della L.R. 30 marzo 2022, n.7, non sorge alcun credito d'imposta. Ai fini della quantificazione e della ripartizione delle detrazioni, si applicano le disposizioni previste dall'articolo 12 del Decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 (Testo unico delle imposte sui redditi) e successive modifiche e integrazioni.'.
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali

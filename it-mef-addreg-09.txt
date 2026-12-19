@@ -1,5 +1,5 @@
-SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=9
-FETCHED: 2026-12-19T11:18:24.569Z
+SOURCE: https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=09&anno=2026
+FETCHED: 2026-12-19T11:19:37.749Z
 
 Ministero dell'Economia e delle Finanze
 --> Ministero dell'Economia e delle Finanze
@@ -155,7 +155,7 @@ Ti trovi in: Home
 - Aliquote applicabili
 - Ricerca aliquote applicabili
 - Risultato ricerca
-Risultato interrogazione regione/provincia autonoma: REGIONE LIGURIA codice regione 9
+Risultato interrogazione regione/provincia autonoma: REGIONE LIGURIA codice regione 09
 Selezionare l'anno:
 2026
 2025
@@ -169,7 +169,19 @@ Selezionare l'anno:
 2017
 2016
 2015
-Non ci sono dati disponibili
+Data di pubblicazione: 28-GEN-26
+La tabella riporta i dati dell'addizionale regionale all'Irpef per la regione selezionata
+Aliquota |
+Fascia di applicazione |
+1.23 |
+fino a 28000.00 euro |
+3.18 |
+oltre 28000.00 e fino a 50000.00 euro |
+3.23 |
+oltre 50000.00 euro |
+Norme di riferimento
+Legge Regionale 9 ottobre 2024 n. 17 articolo 2 bis come modificata dalla Legge regionale 31 marzo 2025 n. 3. Legge Regionale 17 marzo 2022 n. 3 articolo 1. Decreto Legislativo 6 maggio 2011 n. 68 articolo 6.
+Trovati 1 risultati
 Dipartimento delle Finanze
 Dipartimento
 Area riservata ai soggetti istituzionali
