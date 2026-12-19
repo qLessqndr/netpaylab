@@ -67,8 +67,7 @@
     },
     {
       "id": "it-mef-addreg-08",
-      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8",
-      "raw": true
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8"
     },
     {
       "id": "it-mef-addreg-09",
@@ -92,8 +91,7 @@
     },
     {
       "id": "it-mef-addreg-14",
-      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=14",
-      "raw": true
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=14"
     },
     {
       "id": "it-mef-addreg-15",
@@ -126,6 +124,86 @@
     {
       "id": "it-ade-circolare-4e-2022",
       "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/4169770/Circolare+n.+4+del+18+febbraio+2022.pdf/"
+    },
+    {
+      "id": "it-mef-addreg-01-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=1&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-01-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=1&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-02-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=2&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-02-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=2&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-03-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=3&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-03-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=3&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-04-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=4&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-04-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=4&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-05-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=5&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-05-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=5&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-06-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=6&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-06-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=6&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-07-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=7&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-07-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=7&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-08-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-08-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=8&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-09-2025",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=9&anno=2025"
+    },
+    {
+      "id": "it-mef-addreg-09-2024",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=9&anno=2024"
+    },
+    {
+      "id": "it-mef-addreg-12-2026-d2",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=12&anno=2026&delibera=2"
+    },
+    {
+      "id": "it-mef-addreg-14-2026-d2",
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/addregirpef.php?reg=14&anno=2026&delibera=2"
     }
   ]
 }
