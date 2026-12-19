@@ -1,0 +1,35 @@
+name: official-source-snapshots
+# Saves text copies of official tax sources on the 'snapshots' branch. Never changes published numbers.
+on:
+  push:
+    branches: [main]
+    paths: ['sources/list.json', 'scripts/fetch-sources.mjs', '.github/workflows/sources.yml']
+  schedule: [{ cron: '23 5 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get install -y -q poppler-utils
+      - name: Download official sources
+        run: node scripts/fetch-sources.mjs "$RUNNER_TEMP/snap"
+      - name: Commit copies to the snapshots branch
+        run: |
+          git config user.name "netpaylab-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q --depth=1 origin snapshots; then git checkout -q -B snapshots FETCH_HEAD; else git checkout -q --orphan snapshots; fi
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp "$RUNNER_TEMP"/snap/*.txt "$RUNNER_TEMP"/snap/_status.json .
+          git add -A
+          git diff --cached --quiet || git commit -qm "snapshots $(date -u +%F)"
+          git push origin snapshots
+      - name: Open an issue if a source could not be read
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          f=$(node -e "console.log(require('./_status.json').failures.join(', '))")
+          [ -z "$f" ] || gh issue create --title "Source snapshot failed $(date -u +%F)" --body "Could not read: $f. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
