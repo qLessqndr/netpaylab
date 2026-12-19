@@ -1,5 +1,5 @@
 SOURCE: https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Addizionale-regionale-allIRPEF/disciplina-del-tributo/
-FETCHED: 2026-12-19T11:15:16.036Z
+FETCHED: 2026-12-19T11:16:54.963Z
 
 Dipartimento delle Finanze
 Menu di accesso rapido
