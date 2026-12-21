@@ -1,5 +1,5 @@
 SOURCE: https://www.mef.gov.it/focus/Principali-misure-della-legge-di-bilancio-2026/
-FETCHED: 2026-12-19T11:19:26.149Z
+FETCHED: 2026-12-21T13:21:23.417Z
 
 Benvenuto sul sito del Ministero dell’Economia e delle Finanze, conosciuto anche come Portale mef
 Utilizza la navigazione scorrevole per accedere velocemente alle sezioni principali del sito. Premere i tasti CTRL + ALT + 0 per attivare il menù e la tabulazione per navigarlo.
